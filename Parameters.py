@@ -29,7 +29,7 @@ VIZ_PER_COVERAGE=20
 ARTIFACT_EVAL=True
 
 # Here: please choose the figure to regenerate
-FIG='5(a)' # Choose from {3(a), 3(b), 3(c), 4(a), 4(b), 4(c), 4(d), 5(a), 5(b), 5(c), 5(d)}
+FIG='7(d)' # Choose from {3(a), 3(b), 3(c), 4(a), 4(b), 4(c), 4(d), 5(a), 5(b), 5(c), 5(d)}
 
 if ARTIFACT_EVAL==False:
     
@@ -63,7 +63,7 @@ else:
         DT=0.01
         DELTA_STATE=0.002
         DELTA_LOG=0.04
-        print("Parameters set for fig. 4(c)")
+        print("Parameters set for fig. 4(d)")
     elif FIG=='3(a)' or FIG=='3(c)' or FIG=='3(b)':
         PROBABILITY_LOG=5
         DT=0.01
@@ -94,6 +94,36 @@ else:
         DELTA_STATE=0.004
         DELTA_LOG=0.4
         print("Parameters set for fig. 5(d)")
+    elif FIG=='6(a)' or FIG=='6(c)' or FIG=='6(b)':
+        PROBABILITY_LOG=5
+        DT=0.001
+        DELTA_STATE=0.002
+        DELTA_LOG=0.03
+        print("Parameters set for fig. 6(a..c)")
+    elif FIG=='7(a)':
+        PROBABILITY_LOG=5
+        DT=0.001
+        DELTA_STATE=0.002
+        DELTA_LOG=0.03
+        print("Parameters set for fig. 7(a)")
+    elif FIG=='7(b)':
+        PROBABILITY_LOG=5
+        DT=0.001
+        DELTA_STATE=0.002
+        DELTA_LOG=0.04
+        print("Parameters set for fig. 7(b)")
+    elif FIG=='7(c)':
+        PROBABILITY_LOG=3
+        DT=0.001
+        DELTA_STATE=0.002
+        DELTA_LOG=0.03
+        print("Parameters set for fig. 7(c)")
+    elif FIG=='7(d)':
+        PROBABILITY_LOG=3
+        DT=0.001
+        DELTA_STATE=0.002
+        DELTA_LOG=0.04
+        print("Parameters set for fig. 7(d)")
     else:
         print("No such figures found!")
         exit(0)
